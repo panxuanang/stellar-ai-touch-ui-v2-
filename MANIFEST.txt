@@ -1,0 +1,19 @@
+STELLAR AI Touch UI V2
+
+.github/workflows/build-stellar-v2.yml
+build-stellar-v2.yml_COPY_THIS_TO_.github_workflows.txt
+overlay/main/display/stellar/stellar_display.h
+overlay/main/display/stellar/stellar_display.cc
+overlay/main/display/stellar/stellar_avatar.h
+overlay/main/display/stellar/stellar_avatar.c
+scripts/apply_mods.py
+scripts/prepare_secret_config.py
+scripts/image_to_lvgl_rgb565.py
+preview/Touch_UI_V2_480x320.png
+preview/Touch_UI_V2_reference_960x640.png
+docs/REBOOT_DIAGNOSIS.md
+docs/ARCHITECTURE.md
+docs/VALIDATION.md
+README.md
+CHANGELOG.md
+VERSION
